@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Moise 👋
 
-<!--
-**Mlouis26/mlouis26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Claims specialist at State Farm moving into automation and software development.
+I use claims systems every day, so I build tools around real workflow problems.
 
-Here are some ideas to get you started:
+## What I'm working on
+- **Group Trip Planner**: a web app, built on Lovable, that helps groups compare
+  flights and lodging from multiple cities, build a drag-and-drop itinerary, and
+  split costs per person. [live app] (https://tripful.lovable.app)]
+  
+## Skills
+Python · SQL · R · Microsoft BI · Excel · Low-code development (Lovable)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+Python, R, and Microsoft BI refreshers, plus version control with Git and GitHub.
+
+## Connect
+[LinkedIn](https://linkedin.com/in/moise-louis-a27b468a)
